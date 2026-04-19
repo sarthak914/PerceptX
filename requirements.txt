@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+ultralytics
+opencv-python
+numpy
+pandas
+flask
+flask-cors
+streamlit
+sqlalchemy
+timm
+Pillow
+pyyaml
+plotly
+requests
+pytest

@@ -1,0 +1,35 @@
+project:
+  name: "PerceptX"
+  version: "1.0.0"
+
+logging:
+  file: "perceptx.log"
+  level: "INFO"
+
+api:
+  host: "127.0.0.1"
+  port: 5000
+
+dashboard:
+  api_url: "http://127.0.0.1:5000"
+
+yolo_model: "yolov8n.pt"
+midas_model: "MiDaS_small"
+confidence_threshold: 0.4
+lstm_sequence_length: 10
+lstm_prediction_steps: 5
+trajectory_weights: "weights/trajectory_lstm.pt"
+db_path: "database/perceptx.db"
+video_source: 0
+frame_width: 640
+frame_height: 640
+calibration_dir: "data/calibration"
+calibration_file: "data/calibration/calibrationdata.p"
+lane_source_points: []
+lane_destination_points: []
+enable_lane_detection: true
+enable_object_detection: true
+enable_depth_estimation: true
+enable_trajectory_prediction: true
+enable_database_logging: true
+
